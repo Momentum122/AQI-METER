@@ -524,9 +524,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "/home/priyangka/personal/PROJECTS/github/aqi metere/AQI-METER/PCB Files/gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../../github/aqi metere/AQI-METER/3D Models(PCB , Components)/PCB.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
