@@ -49,3 +49,7 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 | 5 | Custom PCB | 5 | 2$ / ₹ 180 | ₹ 180 + shipping (aprrx. 10$) |  JLCPCB | Place where each electronics are attached |
 | 6 | 3D Printed Parts | 7 | ₹ 120.7 | ₹ 845 | robu.in | Unit Price is average price per unit | 
 | 7 | M3X8mm Screw Pack | 1 | 
+| 8 | Heat Shrink Tubing Pack | 1 | 
+| 9 | AWG Silicon Wires | 1 |
+| 10 | USB C Cable | 1 | 
+| 11 | PETG Filament | 1 | 
