@@ -1,5 +1,7 @@
 # AQI METER 
 A 3d Printed , very precise , air quality meter . This model uses a **Sensiron Sen55 environmental sensor** that measures  Particulate Matter , VOC , CO2 , Temperature and Humidity with a **2.42 Inch Oled Display** to show the measurements and a custom PCB with a XIAO Esp32C3 .
+
+Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e970208224d64a62/w/da05509ec7f360cd730f5679/e/45ccb48aa1929a813f80b485?renderMode=0&uiState=6b2165c570f0247f6b203f77
 <img width="856" height="693" alt="image" src="https://github.com/user-attachments/assets/90b734dd-e2df-4efb-a029-76ef620f49b2" />
 
 ## Key Specifications 
@@ -26,5 +28,24 @@ A 3d Printed , very precise , air quality meter . This model uses a **Sensiron S
 
 ## Materials 
 - 1x Sensiron Sen55 Sensor
+- 1x Sen55 6 Pin JST-GH Cable
 - 1x Waveshare 2.42inch OLED Display
 - 1x Seeed Studio XIAO ESP32C3
+- 1x Custom PCB
+- 7x 3D Printed Parts
+- 1x M3X8mm Screw Pack
+- 1x Heat Shrink Tubing Pack
+- 1x 26 AWG Silicone Wire
+- 1x USB C Cable
+- 1x 1 Metre PETG Filament (For Plastic Soldering)
+
+# Bill of Materials
+| S.No. | Component Name | Qty | Unit Price(INR) | Total Price(INR) | Source/Link | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- | :--- |
+| 1 | Sensiron Sen55 Sensor | 1 | ₹ 4,792.00 | ₹ 4,792.00 | https://robu.in/product/sensirion-sen55-sdn-t-environmental-sensor-pm2-5-co2-voc-temp-rh/ | Air Quality Sensor | 
+| 2 | SEN55 6-Pin JST-GH Cable | 1 | ₹ 32.00 | ₹ 32.00 | https://robu.in/product/a1254-06y-1-25mm-6-pin-female-gh-housing-connector-with-300mm-wire30-awg/ | Connection for Sensor to PCB | 
+| 3 | Waveshare 2.42inch OLED Display | 1 | ₹ 1599.00 | ₹ 1599.00 | https://robu.in/product/waveshare-2-42inch-oled-display-modulec-128x64-resolution-spi-i2c-communication/ | Oled Display for displaying values |
+| 4 | Seeed Studio XIAO ESP32C3 | 1 | ₹ 879.00 | ₹ 879.00 | https://robu.in/product/seeed-studio-xiao-esp32c3-tiny-mcu-board-with-wi-fi-and-ble-battery-charge-supported-power-efficiency-and-rich-interface/ | MicroController | 
+| 5 | Custom PCB | 5 | 2$ / ₹ 180 | ₹ 180 + shipping (aprrx. 10$) |  JLCPCB | Place where each electronics are attached |
+| 6 | 3D Printed Parts | 7 | ₹ 120.7 | ₹ 845 | robu.in | Unit Price is average price per unit | 
+| 7 | M3X8mm Screw Pack | 1 | 
