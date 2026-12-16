@@ -2,6 +2,7 @@
 A 3d Printed , very precise , air quality meter . This model uses a **Sensiron Sen55 environmental sensor** that measures  Particulate Matter , VOC , CO2 , Temperature and Humidity with a **2.42 Inch Oled Display** to show the measurements and a custom PCB with a XIAO Esp32C3 .
 
 Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e970208224d64a62/w/da05509ec7f360cd730f5679/e/45ccb48aa1929a813f80b485?renderMode=0&uiState=6b2165c570f0247f6b203f77
+
 <img width="856" height="693" alt="image" src="https://github.com/user-attachments/assets/90b734dd-e2df-4efb-a029-76ef620f49b2" />
 
 ## Key Specifications 
