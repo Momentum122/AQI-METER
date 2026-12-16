@@ -59,7 +59,7 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 | | **REMAINING COST** | | | **₹719** | | Paid using Forge's direct project grant (~7.8 USD) |
 
 # ASSEMBLY
-- Full build instructions on 
+- Full build instructions on https://github.com/Momentum122/AQI-METER/blob/main/Documents/Assembly-guide.md
 
 # ACKNOWLEDGEMENTS 
 - Built for Forge Hackclub.
