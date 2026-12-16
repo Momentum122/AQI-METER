@@ -48,8 +48,8 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 | 4 | Seeed Studio XIAO ESP32C3 | 1 | ₹ 879.00 | ₹ 879.00 | https://robu.in/product/seeed-studio-xiao-esp32c3-tiny-mcu-board-with-wi-fi-and-ble-battery-charge-supported-power-efficiency-and-rich-interface/ | MicroController | 
 | 5 | Custom PCB | 5 | 2$ / ₹ 180 | ₹ 180 + shipping (aprrx. 10$) |  JLCPCB | Place where each electronics are attached |
 | 6 | 3D Printed Parts | 7 | ₹ 120.7 | ₹ 845 | robu.in | Unit Price is average price per unit | 
-| 7 | M3X8mm Screw Pack | 1 | 
-| 8 | Heat Shrink Tubing Pack | 1 | 
-| 9 | AWG Silicon Wires | 1 |
-| 10 | USB C Cable | 1 | 
-| 11 | PETG Filament | 1 | 
+| 7 | M3X8mm Screw Pack | 1 | ₹450 | ₹450 | [amazon.in](https://www.amazon.in/gp/product/B0FR2GL61W?smid=A3QJ5W17I5NVD&psc=1) | Could not find a single pack so decided to get a multi pack |
+| 8 | Heat Shrink Tubing Pack | 1 | ₹164 | ₹164 | [amazon.in](https://www.amazon.in/Rpi-shop-Polyolefin-Insulated-Multicolour/dp/B08S3TP2Q6?source=ps-sl-shoppingads-lpcontext&psc=1&smid=AJ6SIZC8YQDZX) | optional but recommend to avoid short circuits |
+| 9 | AWG Silicon Wires | 1 | ₹ 68.00 | ₹ 68.00 | [robu.in](https://robu.in/product/26awg-multicore-insulated-cable4-cores-silicone/) | If not in stock buy individual colors |
+| 10 | USB C Cable | 1 | ₹ 104.00 | ₹ 104.00 | [robu.in](https://robu.in/product/Black%205A%201.5m%20Type%20A%20to%20Type%20C%20USB%20Fast%20Charging%20Data%20Cable/) | For flashing firmware and giving power |
+| 11 | PETG Filament | 1 | - | - | - | Ask your vendor for a free petg 1 metre sample |
