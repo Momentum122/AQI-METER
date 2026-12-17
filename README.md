@@ -25,7 +25,10 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
   - aqim.kicad_pro
   - aqim.kicad_pcb
   - aqim.kicad_sch
- 
+    
+
+ <img width="1025" height="827" alt="image" src="https://github.com/user-attachments/assets/03b6babf-8373-4449-9b65-a7b1a2108ff7" />
+
 
 ## Materials 
 - 1x Sensiron Sen55 Sensor
@@ -39,6 +42,10 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 - 1x 26 AWG Silicone Wire
 - 1x USB C Cable
 - 1x 1 Metre PETG Filament (For Plastic Soldering)
+
+
+  <img width="979" height="716" alt="image" src="https://github.com/user-attachments/assets/ca2d52e2-ecc0-4a77-967e-59f241d49cd5" />
+
 
 # Bill of Materials
 | S.No. | Component Name | Qty | Unit Price(INR) | Total Price(INR) | Source/Link | Notes |
@@ -57,6 +64,10 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 | | **TOTAL** | | | ₹ 9933 | | Estimated Total Build Cost ( ~107.80$ at ~92.14 INR/USD ) | 
 | | **Less 100$** | | | **-9214.20** | | Deduction $100  ( ~₹9214.20 at ~92.14 INR/USD ) from Total ( Forge Grant ) |
 | | **REMAINING COST** | | | **₹719** | | Paid using Forge's direct project grant (~7.8 USD) |
+
+
+<img width="1098" height="786" alt="image" src="https://github.com/user-attachments/assets/57167dc2-98fa-4957-b440-5852a7474a18" />
+
 
 # ASSEMBLY
 - Full build instructions on https://github.com/Momentum122/AQI-METER/blob/main/Documents/Assembly-guide.md
