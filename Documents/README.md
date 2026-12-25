@@ -50,20 +50,21 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 # Bill of Materials
 | S.No. | Component Name | Qty | Unit Price(INR) | Total Price(INR) | Source/Link | Notes |
 | :---: | :--- | :---: | :---: | :---: | :--- | :--- |
-| 1 | Sensiron Sen55 Sensor | 1 | ₹ 4,792.00 | ₹ 4,792.00 | [robu.in](https://robu.in/product/sensirion-sen55-sdn-t-environmental-sensor-pm2-5-co2-voc-temp-rh/) | Air Quality Sensor | 
-| 2 | SEN55 6-Pin JST-GH Cable | 1 | ₹ 32.00 | ₹ 32.00 | [robu.in](https://robu.in/product/a1254-06y-1-25mm-6-pin-female-gh-housing-connector-with-300mm-wire30-awg/) | Connection for Sensor to PCB | 
+| 1 | Sensiron Sen55 Sensor | 1 | ₹ 4,792.00 | ₹ 4,792.00 | [robu.in](https://robu.in/product/sensirion-sen55-sdn-t-environmental-sensor-pm2-5-co2-voc-temp-rh/) | Air Quality Sensor |
+| 2 | SEN55 6-Pin JST-GH Cable | 1 | ₹ 32.00 | ₹ 32.00 | [robu.in](https://robu.in/product/a1254-06y-1-25mm-6-pin-female-gh-housing-connector-with-300mm-wire30-awg/) | Connection for Sensor to PCB |
 | 3 | Waveshare 2.42inch OLED Display | 1 | ₹ 1599.00 | ₹ 1599.00 | [robu.in](https://robu.in/product/waveshare-2-42inch-oled-display-modulec-128x64-resolution-spi-i2c-communication/) | Oled Display for displaying values |
-| 4 | Seeed Studio XIAO ESP32C3 | 1 | ₹ 879.00 | ₹ 879.00 | [robu.in](https://robu.in/product/seeed-studio-xiao-esp32c3-tiny-mcu-board-with-wi-fi-and-ble-battery-charge-supported-power-efficiency-and-rich-interface/) | MicroController | 
+| 4 | Seeed Studio XIAO ESP32C3 | 1 | ₹ 879.00 | ₹ 879.00 | [robu.in](https://robu.in/product/seeed-studio-xiao-esp32c3-tiny-mcu-board-with-wi-fi-and-ble-battery-charge-supported-power-efficiency-and-rich-interface/) | MicroController |
 | 5 | Custom PCB | 5 | 2$ / ₹ 180 | ₹ 180 + shipping (aprrx. 10$) | [jlcpcb.com](https://jlcpcb.com/) | Place where each electronics are attached |
-| 6 | 3D Printed Parts | 7 | ₹ 120.7 | ₹ 845 | [robu.in](https://robu.in/product/3d-printing-service1/) | Unit Price is average price per unit | 
+| 6 | 3D Printed Parts | 7 | ₹ 120.7 | ₹ 845 | [robu.in](https://robu.in/product/3d-printing-service1/) | Unit Price is average price per unit |
 | 7 | M3X8mm Screw Pack | 1 | ₹450 | ₹450 | [amazon.in](https://www.amazon.in/gp/product/B0FR2GL61W?smid=A3QJ5W17I5NVD&psc=1) | Could not find a single pack so decided to get a multi pack |
 | 8 | Heat Shrink Tubing Pack | 1 | ₹164 | ₹164 | [amazon.in](https://www.amazon.in/Rpi-shop-Polyolefin-Insulated-Multicolour/dp/B08S3TP2Q6?source=ps-sl-shoppingads-lpcontext&psc=1&smid=AJ6SIZC8YQDZX) | optional but recommend to avoid short circuits |
 | 9 | AWG Silicon Wires | 1 | ₹ 68.00 | ₹ 68.00 | [robu.in](https://robu.in/product/26awg-multicore-insulated-cable4-cores-silicone/) | If not in stock buy individual colors |
 | 10 | USB C Cable | 1 | ₹ 104.00 | ₹ 104.00 | [robu.in](https://robu.in/product/Black%205A%201.5m%20Type%20A%20to%20Type%20C%20USB%20Fast%20Charging%20Data%20Cable/) | For flashing firmware and giving power |
 | 11 | PETG Filament | 1 | 0 | 0 | Vendor | Ask your vendor for a free petg 1 metre sample |
-| | **TOTAL** | | | ₹ 9933 | | Estimated Total Build Cost ( ~107.80$ at ~92.14 INR/USD ) | 
+| 12 | TP-Link UH700 USB 3.0 7-Port Hub | 1 | ₹ 2,299.00 | ₹ 2,299.00 | [amazon.in](https://www.amazon.in/dp/B00OTK16FK) | Powered USB hub for powering and flashing |
+| | **TOTAL** | | | ₹ 12232 | | Estimated Total Build Cost ( ~132.75$ at ~92.14 INR/USD ) |
 | | **Less 100$** | | | **-9214.20** | | Deduction $100  ( ~₹9214.20 at ~92.14 INR/USD ) from Total ( Forge Grant ) |
-| | **REMAINING COST** | | | **₹719** | | Paid using Forge's direct project grant (~7.8 USD) |
+| | **REMAINING COST** | | | **₹3018** | | Paid using Forge's direct project grant (~32.8 USD) |
 
 
 <img width="1098" height="786" alt="image" src="https://github.com/user-attachments/assets/57167dc2-98fa-4957-b440-5852a7474a18" />
