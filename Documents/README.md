@@ -12,6 +12,11 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 - **Microcontroller** : Seeed Studio XIAO ESP32C3
 - **Body** : 7 piece split custom enclosure ( 3 chambers )
 
+## WIRING DIAGRAM
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/26d50b1a-d863-4407-aa49-0a4903fe89f9" />
+
+
 ## Repository Structure
 - 3D Models(PCB,Components)
  - Display 3d model
@@ -62,9 +67,11 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 | 10 | USB C Cable | 1 | ₹ 104.00 | ₹ 104.00 | [robu.in](https://robu.in/product/Black%205A%201.5m%20Type%20A%20to%20Type%20C%20USB%20Fast%20Charging%20Data%20Cable/) | For flashing firmware and giving power |
 | 11 | PETG Filament | 1 | 0 | 0 | Vendor | Ask your vendor for a free petg 1 metre sample |
 | 12 | TP-Link UH700 USB 3.0 7-Port Hub | 1 | ₹ 2,299.00 | ₹ 2,299.00 | [amazon.in](https://www.amazon.in/dp/B00OTK16FK) | Powered USB hub for powering and flashing |
-| | **TOTAL** | | | ₹ 12232 | | Estimated Total Build Cost ( ~132.75$ at ~92.14 INR/USD ) |
+| 13 | 4.7k Ohm 0.25W Metal Film Resistor | 10 | ₹ 0.38 | ₹ 3.80 | [robu.in](https://robu.in/product/4-7k-ohm-0-25w-metal-film-resistor-pack-of-100/) | To make sure the Sensor works properly | 
+| | **TOTAL** | | | ₹ 12235.80 | | Estimated Total Build Cost ( ~132.78$ at ~92.14 INR/USD ) |
 | | **Less 100$** | | | **-9214.20** | | Deduction $100  ( ~₹9214.20 at ~92.14 INR/USD ) from Total ( Forge Grant ) |
-| | **REMAINING COST** | | | **₹3018** | | Paid using Forge's direct project grant (~32.8 USD) |
+| | **REMAINING COST** | | | **₹3021.80** | | Paid using Forge's direct project grant (~32.83 USD) |
+
 
 
 <img width="1098" height="786" alt="image" src="https://github.com/user-attachments/assets/57167dc2-98fa-4957-b440-5852a7474a18" />
