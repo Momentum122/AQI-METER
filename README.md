@@ -14,7 +14,7 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 
 ## WIRING DIAGRAM
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/26d50b1a-d863-4407-aa49-0a4903fe89f9" />
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/7dae0804-a3b1-4cef-a158-e6b3e0226102" />
 
 
 ## Repository Structure
@@ -31,8 +31,9 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
   - aqim.kicad_pcb
   - aqim.kicad_sch
     
+## SCHEMATIC 
 
- <img width="1025" height="827" alt="image" src="https://github.com/user-attachments/assets/03b6babf-8373-4449-9b65-a7b1a2108ff7" />
+<img width="824" height="720" alt="image" src="https://github.com/user-attachments/assets/f972ce28-0bc0-486b-b747-1c42e2ae451e" />
 
 
 ## Materials 
@@ -47,10 +48,11 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 - 1x 26 AWG Silicone Wire
 - 1x USB C Cable
 - 1x 1 Metre PETG Filament (For Plastic Soldering)
+- 2x 4.7k Ohm 0.25W Metal Film Resistors
 
-
-  <img width="979" height="716" alt="image" src="https://github.com/user-attachments/assets/ca2d52e2-ecc0-4a77-967e-59f241d49cd5" />
-
+## PCB 3D MODEL
+  
+  <img width="891" height="794" alt="image" src="https://github.com/user-attachments/assets/3fdbef06-fdc7-43fc-b383-889af1ad2327" />
 
 # Bill of Materials
 | S.No. | Component Name | Qty | Unit Price(INR) | Total Price(INR) | Source/Link | Notes |
@@ -72,9 +74,9 @@ Check the interactive 3D Model at : https://cad.onshape.com/documents/9501f884e9
 | | **Less 100$** | | | **-9214.20** | | Deduction $100  ( ~₹9214.20 at ~92.14 INR/USD ) from Total ( Forge Grant ) |
 | | **REMAINING COST** | | | **₹3021.80** | | Paid using Forge's direct project grant (~32.83 USD) |
 
+## PCB DESIGN
 
-
-<img width="1098" height="786" alt="image" src="https://github.com/user-attachments/assets/57167dc2-98fa-4957-b440-5852a7474a18" />
+<img width="1069" height="803" alt="image" src="https://github.com/user-attachments/assets/63d4eef3-13e0-414e-bb28-ddd7d4208ba5" />
 
 
 # ASSEMBLY
