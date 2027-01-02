@@ -661,7 +661,7 @@
         "uuid": "056717e9-dc98-48d7-a866-74f27d7e3240"
       }
     ],
-    "used_designators": "Sensor1,Display1,#FLG1-3,#PWR1-11,J1-2,U1",
+    "used_designators": "R1-2,Sensor1,Display1,#FLG1-3,#PWR1-12,J1-2,U1",
     "variants": []
   },
   "sheets": [
